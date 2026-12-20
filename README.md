@@ -13,8 +13,8 @@ installed, configured, and paired entirely from the Home Assistant UI.
 - **One-click pairing:** the pairing code and approval link appear as a Home
   Assistant persistent notification on first start, and clear themselves once
   pairing succeeds.
-- **Notify your family from automations:** a bundled integration is installed
-  automatically, giving you a `notify.*` entity per family member for
+- **Send notifications from automations:** a bundled integration is installed
+  automatically, giving you a `notify.*` entity per member for
   end-to-end-encrypted push notifications.
 - **Persistent & backed up:** pairing identity, keys, ACL, and certificates
   live on the add-on's `/data` volume and are captured by Home Assistant backups.

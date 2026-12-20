@@ -1,7 +1,7 @@
 """The atreoLINK integration.
 
 Bundled with the atreoLINK Home Assistant add-on. Exposes one notify entity per
-family member plus a generic ``atreolink.send_notification`` service for
+member plus a generic ``atreolink.send_notification`` service for
 templated, multi-recipient or severity-tagged messages.
 """
 

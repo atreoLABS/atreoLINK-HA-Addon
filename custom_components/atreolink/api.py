@@ -25,7 +25,7 @@ class AtreoLinkUnsupportedError(AtreoLinkError):
 
 @dataclass(frozen=True, slots=True)
 class Member:
-    """A notification-eligible family member as reported by the agent."""
+    """A notification-eligible member as reported by the agent."""
 
     user_id: str
     name: str

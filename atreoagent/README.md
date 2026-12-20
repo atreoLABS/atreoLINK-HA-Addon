@@ -7,8 +7,8 @@ The pairing code and approval link are surfaced as a Home Assistant persistent
 notification on first start, so you never have to dig through logs to pair.
 
 It also installs a Home Assistant integration that gives you a `notify.*` entity
-per family member, so automations can push end-to-end-encrypted notifications
-straight to your family's phones.
+per member, so automations can push end-to-end-encrypted notifications
+straight to their phones.
 
 See [DOCS.md](DOCS.md) for installation, pairing, notifications, options, and
 requirements.

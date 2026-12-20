@@ -1,6 +1,6 @@
 """Per-member notify entities.
 
-One ``notify.*`` entity is created for each notification-eligible family
+One ``notify.*`` entity is created for each notification-eligible
 member the agent reports. Entities appear and disappear as the coordinator's
 roster changes.
 """

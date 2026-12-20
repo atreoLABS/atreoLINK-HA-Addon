@@ -3,7 +3,7 @@
     "step": {
       "hassio_confirm": {
         "title": "atreoLINK",
-        "description": "Set up the atreoLINK integration to send notifications to your family members from Home Assistant?"
+        "description": "Set up the atreoLINK integration to send notifications to your atreoLINK members from Home Assistant?"
       },
       "user": {
         "title": "atreoLINK",
@@ -27,11 +27,11 @@
   "services": {
     "send_notification": {
       "name": "Send notification",
-      "description": "Sends an end-to-end-encrypted notification to one or more atreoLINK family members.",
+      "description": "Sends an end-to-end-encrypted notification to one or more atreoLINK members.",
       "fields": {
         "target": {
           "name": "Recipients",
-          "description": "Email addresses of the family members to notify."
+          "description": "Email addresses of the members to notify."
         },
         "title": {
           "name": "Title",

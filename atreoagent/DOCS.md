@@ -38,10 +38,10 @@ The notification appears once and does not return. To add Home Assistant later,
 go to your server in atreoLINK, choose **Manage**, and add an app manually with
 those same values.
 
-## Notifying family members from automations
+## Notifying members from automations
 
 The add-on can send **end-to-end-encrypted** push notifications to your
-atreoLINK family members straight from Home Assistant automations. atreoLINK
+atreoLINK members straight from Home Assistant automations. atreoLINK
 relays only the ciphertext; only the recipient's devices can decrypt it.
 
 ### The bundled integration (recommended)
@@ -55,7 +55,7 @@ The add-on ships a Home Assistant integration and installs it for you on start.
    **Add integration → atreoLINK** (host `127.0.0.1`, port `9876`, and the API
    key from your atreoLINK dashboard).
 
-You then get one **`notify.*` entity per family member**, plus an
+You then get one **`notify.*` entity per member**, plus an
 `atreolink.send_notification` action. No API key to copy in the common case.
 
 ```yaml
@@ -127,7 +127,7 @@ automatically.
 | `proxy_trusted_proxies` | _(empty)_ | CIDRs whose `X-Forwarded-*` headers are trusted |
 | `ha_trust_proxy` | `true` | Auto-configure HA to trust the built-in reverse proxy (adds an `http:` block to `configuration.yaml`). See *Reverse-proxy trust* below. |
 | `certs_email` | _(unset)_ | Let's Encrypt contact address |
-| `notify_port` | `9876` | Local notification API (see *Notifying family members* above) |
+| `notify_port` | `9876` | Local notification API (see *Notifying members* above) |
 | `smtp_enabled` | `false` | SMTP-to-push gateway (LAN-only) |
 | `smtp_listen` | `0.0.0.0:2525` | Keep this bound to a LAN address |
 | `smtp_max_message_bytes` | `1048576` | |
