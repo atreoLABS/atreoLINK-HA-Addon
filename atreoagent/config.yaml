@@ -1,5 +1,5 @@
 name: atreoLINK
-version: "0.2.1"
+version: "0.2.2"
 slug: atreoagent
 description: Self-hosted atreoLINK agent — WireGuard tunnel, ACL reverse proxy, encrypted push + SMTP gateway.
 url: https://github.com/atreoLABS/atreoLINK-HA-Addon
