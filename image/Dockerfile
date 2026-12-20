@@ -2,7 +2,7 @@
 # always ships the agent it was cut against. Bump this, then bump `version:` in
 # atreoagent/config.yaml so users receive it. Override for a one-off build with
 # `--build-arg AGENT_IMAGE=...`.
-ARG AGENT_IMAGE=ghcr.io/atreolabs/atreoagent:1.3.3
+ARG AGENT_IMAGE=ghcr.io/atreolabs/atreoagent:1.3.5
 FROM ${AGENT_IMAGE}
 
 # bash (string handling), jq (parse add-on options + manifests), curl (Supervisor API).
